@@ -1,0 +1,1 @@
+This is new.txt, added on the test-branch.
