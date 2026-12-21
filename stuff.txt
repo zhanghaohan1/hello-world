@@ -1,1 +1,2 @@
 Hello from stuff.txt - created on the GitHub web interface.
+Updated from the terminal: added a second line on this local machine.
